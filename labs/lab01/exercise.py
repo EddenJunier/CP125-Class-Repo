@@ -1,8 +1,25 @@
-def calculate_bill(meal_price):
-    tax = meal_price * 0.06  # 6% SST
-    service_charge = 2.00
-    total = meal_price + tax + service_charge
-    return total
+def get_name():
+    return input("Enter student name: ")
 
-total1 = calculate_bill(8.50)  # Nasi Lemak
-print(f"Customer 1 total: RM{total1:.2f}")
+
+def get_score():
+    return int(input("Enter score: "))
+
+
+def determine_status(score):
+    if score >= 50:
+        return "Pass"
+    else:
+        return "Fail"
+
+
+def display_results(name, score, status):
+    print(f"Student: {name}")
+    print(f"Score: {score}")
+    print(f"Status: {status}")
+
+
+name = get_name()
+score = get_score()
+status = determine_status(score)
+display_results(name, score, status)
